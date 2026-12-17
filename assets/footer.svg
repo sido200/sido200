@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Merci pour la visite">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <style>
+      .a{animation:m 8s ease-in-out infinite alternate}.b{animation:m 11s ease-in-out infinite alternate-reverse}
+      @keyframes m{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+      text{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
+    </style>
+  </defs>
+  <g class="b" opacity="0.35"><path d="M0 90 C150 50 300 130 450 90 S750 50 900 90 S1200 130 1350 90 V170 H0 Z" fill="url(#w)"/></g>
+  <g class="a" opacity="0.9"><path d="M0 115 C150 85 300 145 450 115 S750 85 900 115 S1200 145 1350 115 V170 H0 Z" fill="url(#w)"/></g>
+  <text x="600" y="48" text-anchor="middle" font-size="22" font-weight="700" fill="#A78BFA">Merci pour la visite ✦</text>
+</svg>

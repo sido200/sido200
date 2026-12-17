@@ -1,95 +1,61 @@
-<h1 align="center">Salut 👋, moi c'est Sidali Chouiref</h1>
-<h3 align="center">Informaticien · Co-chef de projet ERP & Digitalisation · Ingénieur IA</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Co-chef+de+projet+ERP+%26+Digitalisation;Ing%C3%A9nieur+IA+%7C+LLM+%7C+GNN+%7C+Knowledge+Graphs;D%C3%A9veloppeur+Full-Stack+JS+%7C+React+%7C+Next.js" alt="Typing SVG" />
+  <img src="./assets/header.svg" width="100%" alt="Sidali Chouiref — Informaticien, Co-chef de projet ERP & Digitalisation, Ingénieur IA" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/sido200"><img src="https://komarev.com/ghpvc/?username=sido200&color=38bdf8&style=flat-square&label=Visites" alt="visites" /></a>
+  <a href="https://sidalichouiref.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0B1024?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sidali-chouiref-b9ab5218a/"><img src="https://img.shields.io/badge/LinkedIn-0B1024?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn" /></a>
+  <a href="mailto:sidali20012017@outlook.com"><img src="https://img.shields.io/badge/Email-0B1024?style=for-the-badge&logo=microsoftoutlook&logoColor=F472B6" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sido200&color=8B5CF6&style=for-the-badge&label=VISITES" alt="visites" />
 </p>
 
----
+<br/>
 
-### 🚀 À propos de moi
+## ✦ À propos
 
-- 🏢 Actuellement **informaticien, co-chef de projet ERP & digitalisation** et **ingénieur IA** chez **OPLA EPIC**
-- 🤖 Passionné par l'IA : **LLM** (embeddings, prompt engineering), **GNN**, **Knowledge Graphs**, Machine Learning
-- 💻 Développeur **Full-Stack JS** : React, Next.js, Node.js, NestJS, React Native
-- 👨‍🏫 Ancien **Lead Développeur Web** (équipe de 3 devs) et **formateur MERN**
-- 🎓 Master en **Systèmes Informatiques Intelligents** (USTHB)
-- 📍 Alger, Algérie · 🗣️ Arabe & Français (C2)
-- 🌐 Portfolio : [sidalichouiref.netlify.app](https://sidalichouiref.netlify.app/)
-- 📫 Me contacter : [sidali20012017@outlook.com](mailto:sidali20012017@outlook.com)
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+**Aujourd'hui**
 
-### 💼 Parcours
+🏢 Informaticien chez **OPLA EPIC**<br/>
+🧭 Co-chef de projet **ERP & Digitalisation**<br/>
+🤖 Ingénieur **IA** : LLM, GNN, Knowledge Graphs<br/>
+🎨 Conception **UI/UX** : interfaces claires, animées et soignées
 
-| Poste | Structure | Période |
-|---|---|---|
-| Informaticien · Co-chef de projet ERP & Digitalisation · Ingénieur IA | OPLA EPIC | Actuellement |
-| Développeur Full-Stack Freelance | Abou Voyages, Gamz, Sym Industries, RbeyEvents… | 2024 – Présent |
-| Lead Développeur Web | Binnovant | Sept 2024 – Nov 2025 |
-| Formateur Full-Stack JS (MERN) | Code and Sens | Juin 2024 – Nov 2025 |
-| Développeur Full-Stack (Stage) | Modern Facility | Jan 2024 – Mars 2024 |
-| Co-responsable Développement | GDSC UMBB / DevUp | Déc 2022 – Juin 2025 |
+</td>
+<td width="50%" valign="top">
 
----
+**En bref**
 
-### 🎓 Formation
+💻 Développeur **Full-Stack JS** : React, Next.js, NestJS, React Native<br/>
+👨‍🏫 Ex-**Lead Dev** (équipe de 3) et **formateur MERN**<br/>
+🎓 Master **Systèmes Informatiques Intelligents** (USTHB)<br/>
+📍 Alger, Algérie · 🗣️ Arabe & Français (C2)
 
-- **Master Systèmes Informatiques Intelligents** · USTHB (2024 – 2026)  
-  _PFE : système de recommandation basé sur GNN + LLM + Knowledge Graphs_
-- **Licence Systèmes Informatiques** · Université de Boumerdès (2021 – 2024)  
-  _PFE : conception d'une GMAO pour Modern Facility_
-- 🏅 **NVIDIA** – Fundamentals of Deep Learning (2024)
+</td>
+</tr>
+</table>
 
----
+## ✦ Parcours
 
-### 🛠️ Technologies
-
-**Langages**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,c,cpp,java" alt="langages" />
+<p align="center">
+  <img src="./assets/timeline.svg" width="100%" alt="Parcours : OPLA EPIC, Freelance, Binnovant, Code and Sens, Modern Facility, GDSC UMBB / DevUp" />
 </p>
 
-**Frameworks & Librairies**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs,redux,tailwind,materialui,prisma" alt="frameworks" />
+## ✦ Projets notables
+
+<p align="center">
+  <img src="./assets/card-mobilis.svg" width="49%" alt="Plateforme de gestion des points réseaux — Mobilis" />
+  <img src="./assets/card-dashboard.svg" width="49%" alt="Dashboard analytique — Ecomanager / Touché Skincare" />
+  <img src="./assets/card-instaclean.svg" width="49%" alt="Instaclean — back-office de lavage auto à domicile" />
+  <img src="./assets/card-gmao.svg" width="49%" alt="GMAO — Modern Facility" />
 </p>
 
-**Bases de données**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,sqlite" alt="bases de données" />
-</p>
-
-**IA / Data**
-<p align="left">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLM-412991?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
-
-**Outils**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,selenium" alt="outils" />
-</p>
-
----
-
-### 📌 Projets notables
-
-| Projet | Rôle | Réalisations |
-|---|---|---|
-| **Plateforme de gestion des points réseaux – Mobilis** | Front-End | Système de suivi par étapes : ticket → planification → intervention → validation |
-| **Dashboard analytique – Ecomanager / Touché Skincare** | Full-Stack | KPIs, classement des employés, visualisations, export CSV/Excel |
-| **Instaclean – lavage auto à domicile** | Full-Stack | Back-office complet : clients, commandes, réservations, statistiques, reporting |
-| **GMAO – Modern Facility** | Full-Stack | App mobile Expo React Native + backend TypeScript |
-
-**Sur GitHub**
+<details>
+<summary><b>📂 Projets open source sur GitHub</b></summary>
+<br/>
 
 | Projet | Description | Stack |
 |---|---|---|
@@ -99,25 +65,45 @@
 | [blog-omni](https://github.com/sido200/blog-omni) | Blog avec CMS headless | Strapi · React |
 | [newPortfolio](https://github.com/sido200/newPortfolio) | Mon portfolio | React · Framer Motion |
 
----
+</details>
 
-### 📊 Statistiques GitHub
+## ✦ Stack
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sido200&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sido200&layout=compact&theme=tokyonight&hide_border=true" alt="langages" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,c,cpp&theme=dark" alt="Langages" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs,redux,tailwind,materialui,prisma&theme=dark" alt="Frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,sqlite,git,github,figma,vscode&theme=dark" alt="Bases de données et outils" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sido200&theme=tokyonight&hide_border=true" alt="streak" />
+  <img src="https://img.shields.io/badge/NumPy-0B1024?style=flat-square&logo=numpy&logoColor=67E8F9" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-0B1024?style=flat-square&logo=pandas&logoColor=A78BFA" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-0B1024?style=flat-square&logo=python&logoColor=F472B6" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-0B1024?style=flat-square&logo=python&logoColor=FBBF24" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/LLM_·_Embeddings-0B1024?style=flat-square&logo=openai&logoColor=67E8F9" alt="LLM" />
+  <img src="https://img.shields.io/badge/GNN_·_Knowledge_Graphs-0B1024?style=flat-square&logo=graphql&logoColor=A78BFA" alt="GNN" />
+  <img src="https://img.shields.io/badge/NVIDIA-Deep_Learning-0B1024?style=flat-square&logo=nvidia&logoColor=76B900" alt="NVIDIA Deep Learning" />
 </p>
 
----
+## ✦ Formation
 
-### 🤝 Me retrouver
+| | Diplôme | Établissement | Projet de fin d'études |
+|---|---|---|---|
+| 🎓 | **Master Systèmes Informatiques Intelligents** · 2024 – 2026 | USTHB | Système de recommandation **GNN + LLM + Knowledge Graphs** |
+| 🎓 | **Licence Systèmes Informatiques** · 2021 – 2024 | Université de Boumerdès | **GMAO** pour Modern Facility |
+| 🏅 | **Fundamentals of Deep Learning** · 2024 | NVIDIA | — |
+
+## ✦ Activité
 
 <p align="center">
-  <a href="https://sidalichouiref.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sidali-chouiref-b9ab5218a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sidali20012017@outlook.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sido200&show_icons=true&hide_border=true&count_private=true&bg_color=0B1024&title_color=67E8F9&icon_color=A78BFA&text_color=CBD5E1&ring_color=F472B6" alt="Stats GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sido200&layout=compact&hide_border=true&bg_color=0B1024&title_color=67E8F9&text_color=CBD5E1" alt="Langages" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sido200&bg_color=0B1024&color=CBD5E1&line=A78BFA&point=67E8F9&area=true&area_color=8B5CF6&hide_border=true&radius=16" alt="Graphique d'activité" />
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Merci pour la visite" />
 </p>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-label="GMAO · Modern Facility">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1024"/><stop offset="1" stop-color="#141A3A"/></linearGradient>
+<radialGradient id="glow" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#FBBF24" stop-opacity="0.28"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient>
+<style>text{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}</style></defs>
+<rect x="8" y="8" width="584" height="254" rx="20" fill="url(#g)"/>
+<rect x="8" y="8" width="584" height="254" rx="20" fill="url(#glow)"/>
+<rect x="8.5" y="8.5" width="583" height="253" rx="19.5" fill="none" stroke="#FBBF24" stroke-opacity="0.35"/>
+<rect x="32" y="8" width="64" height="4" rx="2" fill="#FBBF24"/>
+<g transform="translate(500,64)" fill="none" stroke="#FBBF24" stroke-width="3">
+<circle r="16"/><circle r="6" fill="#FBBF24"/>
+<g stroke-linecap="round"><line x1="0" y1="-22" x2="0" y2="-28"/><line x1="0" y1="22" x2="0" y2="28"/><line x1="-22" y1="0" x2="-28" y2="0"/><line x1="22" y1="0" x2="28" y2="0"/>
+<line x1="15.5" y1="15.5" x2="19.8" y2="19.8"/><line x1="-15.5" y1="-15.5" x2="-19.8" y2="-19.8"/><line x1="15.5" y1="-15.5" x2="19.8" y2="-19.8"/><line x1="-15.5" y1="15.5" x2="-19.8" y2="19.8"/></g>
+<animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="12s" repeatCount="indefinite" additive="sum"/></g>
+<text x="32" y="64" fill="#FCD34D" font-size="12.5" font-weight="700" letter-spacing="2">PROJET</text>
+<rect x="100" y="49" width="94" height="22" rx="11" fill="#FBBF24" fill-opacity="0.15"/><text x="147" y="64" text-anchor="middle" fill="#FCD34D" font-size="12" font-weight="600">Full-Stack</text>
+<text x="32" y="101" fill="#F1F5F9" font-size="25" font-weight="700">GMAO · Modern Facility</text>
+<text x="32" y="132" fill="#94A3B8" font-size="15">Application mobile multiplateforme de suivi</text><text x="32" y="156" fill="#94A3B8" font-size="15">des tâches de maintenance + backend</text><text x="32" y="180" fill="#94A3B8" font-size="15">TypeScript. Automatisation des tâches.</text>
+<rect x="32" y="214" width="113" height="28" rx="14" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="89" y="233" text-anchor="middle" fill="#FCD34D" font-size="13" font-weight="600">React Native</text><rect x="153.2" y="214" width="52" height="28" rx="14" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="179" y="233" text-anchor="middle" fill="#FCD34D" font-size="13" font-weight="600">Expo</text><rect x="213.6" y="214" width="98" height="28" rx="14" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="263" y="233" text-anchor="middle" fill="#FCD34D" font-size="13" font-weight="600">TypeScript</text>
+</svg>
